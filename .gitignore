@@ -28,3 +28,8 @@ yarn.lock
 *.sw?
 
 /.opencode
+
+/.graphify-out
+/graphify-out/
+
+AGENTS.md
